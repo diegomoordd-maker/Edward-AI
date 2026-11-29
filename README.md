@@ -1,5 +1,4 @@
 # Edward-AI
-# Edward AI
 
 ### Building a more personal, intelligent AI assistant.
 
